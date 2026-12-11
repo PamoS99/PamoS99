@@ -1,10 +1,9 @@
 <h1 align="center">👋 Hi there, I’m Pamoda Abeyweera 🤗</h1>
-<h3 align="center">🦾 An Energetic Mechatronic Engineering Undergrad 🎓</h3>
+<h3 align="center">🦾 An Mechatronic Engineering Graduate 🎓</h3>
 
 - Is passionate About  .  .  .
   <h4 align="center">ROBOTICS & AUTOMATION 👾</h4>
-  <h4 align="center">MACHINE LEARNING & AI 🧩</h4>
-  <h4 align="center">PROGRAMMING 👩🏽‍💻</h4>
+  <h4 align="center">CONTROLS & DYNAMICS 🧩</h4>
 
 
 
